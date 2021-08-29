@@ -1,4 +1,3 @@
-# Installation & Setup
 1. Install [Blender](https://www.blender.org/download/) (2.9 or newer)
 2. Download the latest release from [Releases](https://github.com/Waffle1434/Halo-Reach-Forge-Assistant/releases).
 3. Open `forge.blend` with Blender, open the `Scripting` tab, and hit Play on the `forge.py` script.
